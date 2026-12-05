@@ -165,7 +165,7 @@ In a normal terminal, plain `uv` commands work as usual.
 
 ## 9. Git and GitHub
 
-- Repository: <https://github.com/mumtazmaqsood/mailroom> (private).
+- Repository: <https://github.com/mumtazmaqsood/mailroom> (public).
 - Main branch: `main`.
 - Small commits with clear messages saying *what* and *why*
   (for example `add function to count parcels per person`).
